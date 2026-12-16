@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adha bot studio — BOT.ADHA</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+  <header class="sticky top-0 z-30 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur">
+    <div class="mx-auto flex max-w-5xl items-center justify-between px-4 py-4 sm:px-6">
+      <a href="#beranda" class="flex items-center gap-3 rounded-xl focus:outline-none focus:ring-2 focus:ring-emerald-400">
+        <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400 ring-1 ring-emerald-500/30">
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="4" y="6" width="16" height="12" rx="3" />
+            <path d="M9 12h.01M15 12h.01M12 3v3M8 18v2M16 18v2" stroke-linecap="round" />
+          </svg>
+        </span>
+        <div>
+          <p class="text-sm font-semibold tracking-tight text-white">Adha bot studio</p>
+          <p class="text-xs font-medium text-emerald-400">BOT.ADHA &bull; Adhiestara Adha Riezqa</p>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-6 text-sm text-slate-300 md:flex" aria-label="Navigasi Utama">
+        <a href="#layanan" class="rounded-lg px-2 py-1 transition hover:text-white">Layanan</a>
+        <a href="#alur" class="rounded-lg px-2 py-1 transition hover:text-white">Alur Kerja</a>
+        <a href="#faq" class="rounded-lg px-2 py-1 transition hover:text-white">FAQ</a>
+        <a href="#status" class="rounded-lg px-2 py-1 transition hover:text-white">Status</a>
+        <a href="#kontak" class="rounded-xl bg-emerald-500 px-4 py-2 font-medium text-slate-950 transition hover:bg-emerald-400">Kontak</a>
+      </nav>
+
+      <a href="#kontak" class="rounded-xl bg-emerald-500 px-3.5 py-2 text-xs font-semibold text-slate-950 transition hover:bg-emerald-400 md:hidden">
+        Kontak
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section id="beranda" class="relative overflow-hidden border-b border-slate-800/70">
+      <div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 sm:py-20">
+        <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-medium text-emerald-300">
+              <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+              WhatsApp Cloud API &bull; Dikelola oleh Adhiestara Adha Riezqa
+            </div>
+
+            <h1 class="mt-5 text-3xl font-bold tracking-tight text-white sm:text-5xl">
+              Otomatisasi Bot WhatsApp yang Simpel dan Responsif.
+            </h1>
+
+            <p class="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg">
+              <strong class="font-semibold text-white">Adha bot studio</strong> (dikelola oleh <strong class="font-semibold text-white">Adhiestara Adha Riezqa</strong>) mengembangkan ekosistem <strong class="font-semibold text-emerald-400">BOT.ADHA</strong> untuk kebutuhan konversi media instan lewat perintah <code class="rounded-md bg-slate-800 px-2 py-0.5 text-sm text-emerald-300">.stiker</code> dan integrasi webhook WhatsApp Cloud API yang tertata.
+            </p>
+
+            <div class="mt-7 flex flex-col gap-3 sm:flex-row">
+              <a href="#layanan" class="inline-flex items-center justify-center rounded-xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400">
+                Lihat Layanan Bot
+              </a>
+              <a href="#kontak" class="inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-900 px-5 py-3 text-sm font-semibold text-slate-100 transition hover:border-slate-600 hover:bg-slate-800">
+                Informasi Kontak &amp; Status
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="rounded-2xl border border-slate-800 bg-slate-900/90 p-6 shadow-xl">
+              <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+                <div>
+                  <p class="text-xs font-medium uppercase tracking-wider text-slate-400">Identitas Aplikasi</p>
+                  <p class="mt-1 text-lg font-semibold text-white">BOT.ADHA</p>
+                </div>
+                <span class="rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-semibold text-emerald-300 ring-1 ring-emerald-500/30">
+                  Siap Terhubung
+                </span>
+              </div>
+
+              <dl class="mt-4 space-y-3.5 text-sm">
+                <div class="flex items-center justify-between gap-4">
+                  <dt class="text-slate-400">Studio</dt>
+                  <dd class="font-medium text-slate-100">Adha bot studio</dd>
+                </div>
+                <div class="flex items-center justify-between gap-4">
+                  <dt class="text-slate-400">Pengelola</dt>
+                  <dd class="font-medium text-slate-100">Adhiestara Adha Riezqa</dd>
+                </div>
+                <div class="flex items-center justify-between gap-4">
+                  <dt class="text-slate-400">Perintah Utama</dt>
+                  <dd class="rounded-lg bg-slate-800 px-2.5 py-1 font-mono text-xs text-emerald-300">.stiker</dd>
+                </div>
+                <div class="flex items-center justify-between gap-4">
+                  <dt class="text-slate-400">Integrasi</dt>
+                  <dd class="font-medium text-slate-100">WhatsApp Cloud API</dd>
+                </div>
+                <div class="flex items-center justify-between gap-4">
+                  <dt class="text-slate-400">Domisili &amp; Zona</dt>
+                  <dd class="font-medium text-slate-100">Banjarmasin &bull; GMT+08:00</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="layanan" class="border-b border-slate-800/70 py-14 sm:py-16">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6">
+        <div class="max-w-2xl">
+          <p class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Layanan Utama</p>
+          <h2 class="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+            Fokus pada Kecepatan Respons &amp; Kejelasan Alur
+          </h2>
+          <p class="mt-3 text-sm leading-relaxed text-slate-300 sm:text-base">
+            Dirancang agar pesan masuk dari WhatsApp diproses secara terstruktur antara webhook penerima pesan dan layanan pengolah media.
+          </p>
+        </div>
+
+        <div class="mt-8 grid grid-cols-1 gap-5 md:grid-cols-2">
+          <article class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 transition hover:border-slate-700">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-400">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14" stroke-linecap="round" stroke-linejoin="round" />
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+              </svg>
+            </div>
+            <h3 class="mt-4 text-lg font-semibold text-white">Bot Stiker Instan (.stiker)</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-300">
+              Mengubah gambar atau klip video pendek yang dikirim pengguna menjadi stiker WhatsApp secara otomatis ketika menyertakan perintah <code class="rounded bg-slate-800 px-1.5 py-0.5 text-xs text-emerald-300">.stiker</code>.
+            </p>
+          </article>
+
+          <article class="rounded-2xl border border-slate-800 bg-slate-900/70 p-6 transition hover:border-slate-700">
+            <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-sky-500/15 text-sky-400">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="mt-4 text-lg font-semibold text-white">Otomatisasi WhatsApp Cloud API</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-300">
+              Menghubungkan verifikasi webhook, penerimaan event pesan masuk, serta pengiriman balasan terotomatis melalui infrastruktur WhatsApp Business Platform.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="alur" class="border-b border-slate-800/70 py-14 sm:py-16">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6">
+        <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Alur Pemrosesan Pesan</h2>
+        <p class="mt-2 text-sm text-slate-300 sm:text-base">
+          Tiga tahap sederhana dari pengiriman media hingga stiker diterima kembali oleh pengguna.
+        </p>
+
+        <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/50 p-5">
+            <span class="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-emerald-500/15 text-xs font-bold text-emerald-300">01</span>
+            <h3 class="mt-3 text-base font-semibold text-white">Kirim Media + .stiker</h3>
+            <p class="mt-1.5 text-sm text-slate-300">
+              Pengguna mengirim foto atau video singkat dengan caption <code class="text-emerald-300">.stiker</code> ke nomor bot.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/50 p-5">
+            <span class="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-emerald-500/15 text-xs font-bold text-emerald-300">02</span>
+            <h3 class="mt-3 text-base font-semibold text-white">Webhook &amp; Konversi</h3>
+            <p class="mt-1.5 text-sm text-slate-300">
+              Webhook menerima payload pesan dan meneruskan media ke layanan pengolah untuk dikonversi menjadi format stiker.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/50 p-5">
+            <span class="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-emerald-500/15 text-xs font-bold text-emerald-300">03</span>
+            <h3 class="mt-3 text-base font-semibold text-white">Balasan Otomatis</h3>
+            <p class="mt-1.5 text-sm text-slate-300">
+              Hasil stiker dikirim kembali ke ruang obrolan pengguna melalui WhatsApp Cloud API.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="border-b border-slate-800/70 py-14 sm:py-16">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6">
+        <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Pertanyaan Umum &amp; Penggunaan</h2>
+        <div class="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
+            <h3 class="text-base font-semibold text-white">Bagaimana cara memakai perintah .stiker?</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-300">
+              Kirim gambar atau klip video pendek ke nomor bot lalu ketik <code class="rounded bg-slate-800 px-1.5 py-0.5 text-xs text-emerald-300">.stiker</code> pada kolom caption.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
+            <h3 class="text-base font-semibold text-white">Bagaimana pengelolaan data pesan?</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-300">
+              Media yang dikirim diproses seperlunya untuk membuat balasan stiker dan tidak digunakan untuk tujuan iklan komersial pihak ketiga.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="status" class="py-14 sm:py-16">
+      <div class="mx-auto max-w-5xl px-4 sm:px-6">
+        <div id="kontak" class="rounded-2xl border border-slate-800 bg-slate-900 p-6 sm:p-8">
+          <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
+            <div class="max-w-xl">
+              <div class="inline-flex items-center gap-2 rounded-full bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-300">
+                <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+                Status Layanan: Aktif &amp; Dalam Pengembangan
+              </div>
+              <h2 class="mt-3 text-2xl font-bold tracking-tight text-white">
+                Informasi Proyek &amp; Kontak Adha bot studio
+              </h2>
+              <p class="mt-2 text-sm leading-relaxed text-slate-300">
+                Halaman ini berfungsi sebagai profil proyek <strong class="text-white">BOT.ADHA</strong> di bawah pengelolaan <strong class="text-white">Adhiestara Adha Riezqa</strong> (<strong class="text-white">Adha bot studio</strong>), Banjarmasin, Kalimantan Selatan, Indonesia.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-3 sm:flex-row lg:flex-col">
+              <a
+                href="mailto:kontak@adha.bot"
+                class="inline-flex items-center justify-center rounded-xl bg-emerald-500 px-5 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400"
+              >
+                kontak@adha.bot
+              </a>
+              <button
+                type="button"
+                id="copyInfoBtn"
+                class="inline-flex items-center justify-center rounded-xl border border-slate-700 bg-slate-800/80 px-5 py-3 text-sm font-medium text-slate-100 transition hover:bg-slate-800"
+              >
+                Salin Info Studio
+              </button>
+            </div>
+          </div>
+
+          <p id="copyFeedback" class="mt-4 hidden text-xs font-medium text-emerald-400" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800/80 bg-slate-950 py-6">
+    <div class="mx-auto flex max-w-5xl flex-col items-center justify-between gap-3 px-4 text-center text-xs text-slate-400 sm:flex-row sm:px-6 sm:text-left">
+      <p>&copy; <span id="year">2026</span> Adha bot studio &mdash; BOT.ADHA &bull; Adhiestara Adha Riezqa.</p>
+      <p>Banjarmasin, Kalimantan Selatan &bull; GMT+08:00</p>
+    </div>
+  </footer>
+
+  <script>
+    (function initPage() {
+      try {
+        const yearEl = document.getElementById('year');
+        if (yearEl) {
+          yearEl.textContent = String(new Date().getFullYear());
+        }
+
+        const copyBtn = document.getElementById('copyInfoBtn');
+        const feedbackEl = document.getElementById('copyFeedback');
+        const studioSummary = 'Adha bot studio | BOT.ADHA | Pengelola: Adhiestara Adha Riezqa | Layanan Bot Stiker (.stiker) & WhatsApp Cloud API | kontak@adha.bot';
+
+        if (copyBtn && feedbackEl) {
+          copyBtn.addEventListener('click', function handleCopy() {
+            let copied = false;
+            try {
+              const tempInput = document.createElement('textarea');
+              tempInput.value = studioSummary;
+              tempInput.setAttribute('readonly', '');
+              tempInput.style.position = 'fixed';
+              tempInput.style.opacity = '0';
+              document.body.appendChild(tempInput);
+              tempInput.select();
+              copied = document.execCommand('copy');
+              document.body.removeChild(tempInput);
+            } catch (copyErr) {
+              copied = false;
+            }
+
+            feedbackEl.classList.remove('hidden');
+            if (copied) {
+              feedbackEl.textContent = 'Informasi Adha bot studio / BOT.ADHA berhasil disalin ke clipboard.';
+            } else {
+              feedbackEl.textContent = 'Info: ' + studioSummary;
+            }
+          });
+        }
+      } catch (err) {
+      }
+    })();
+  </script>
+</body>
+</html>
